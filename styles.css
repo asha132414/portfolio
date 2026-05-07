@@ -1,0 +1,109 @@
+/* Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header{
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header h1{
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+header p{
+    font-size: 18px;
+}
+
+/* Sections */
+section{
+    width: 85%;
+    margin: 25px auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Section Headings */
+section h2{
+    color: #1e3c72;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #2a5298;
+    padding-bottom: 5px;
+}
+
+/* Lists */
+ul{
+    list-style: none;
+}
+
+ul li{
+    background-color: #eef3ff;
+    margin: 10px 0;
+    padding: 12px;
+    border-left: 5px solid #2a5298;
+    border-radius: 5px;
+}
+
+/* Paragraphs */
+p{
+    margin-bottom: 10px;
+}
+
+/* Links */
+a{
+    color: #2a5298;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover{
+    text-decoration: underline;
+}
+
+/* Footer */
+footer{
+    background-color: #1e3c72;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* Hover Effect */
+section:hover{
+    transform: scale(1.01);
+    transition: 0.3s;
+}
+
+/* Mobile Responsive */
+@media(max-width: 768px){
+
+    section{
+        width: 95%;
+    }
+
+    header h1{
+        font-size: 28px;
+    }
+
+    header p{
+        font-size: 16px;
+    }
+}
